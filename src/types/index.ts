@@ -42,6 +42,7 @@ export type OrderStatus =
 export interface Product {
   id: string;
   name: string;
+  brand?: string;
   slug: string;
   description: string;
   category: ProductCategory;
