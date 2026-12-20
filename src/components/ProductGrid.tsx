@@ -82,6 +82,7 @@ export function ProductGrid({
       const matchQuery =
         !query ||
         p.name.toLowerCase().includes(query) ||
+        (p.brand || '').toLowerCase().includes(query) ||
         p.garment_type.toLowerCase().includes(query) ||
         p.category.toLowerCase().includes(query) ||
         (p.description || '').toLowerCase().includes(query);
@@ -412,7 +413,7 @@ export function ProductGrid({
                         {product.name}
                       </button>
                       <p className="text-[11px] text-[#7c756b] mt-1">
-                        {product.category} &middot; {product.garment_type}
+                        {product.brand ? `${product.brand} · ` : ''}{product.category} &middot; {product.garment_type}
                       </p>
                     </div>
 
