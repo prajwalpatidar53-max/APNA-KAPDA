@@ -202,7 +202,7 @@ export function ProductDetailPage({
         {/* Sticky Purchase Card */}
         <div className="lg:col-span-5 lg:sticky lg:top-24 rounded-[28px] bg-[#fffdf9] border border-[#e8e1d5] p-6 sm:p-8 shadow-[0_14px_40px_-24px_rgba(31,29,26,0.14)]">
           <p className="text-[11px] tracking-[0.18em] uppercase text-[#8d5b3c] font-semibold">
-            {product.category} &middot; {product.garment_type}
+            {product.brand ? `${product.brand} · ` : ''}{product.category} &middot; {product.garment_type}
           </p>
 
           <h1 className="font-serif-display text-3xl sm:text-[38px] leading-[1.12] font-medium text-[#1f1d1a] mt-2 text-balance">
